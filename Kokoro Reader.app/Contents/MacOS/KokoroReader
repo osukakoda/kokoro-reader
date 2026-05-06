@@ -1,0 +1,4 @@
+#!/bin/bash
+# Launch Kokoro Reader
+exec /opt/homebrew/bin/python3.11 \
+    "/Users/oscarabizanda/code-projects/kokoro-reader/kokoro_reader.py" "$@"
